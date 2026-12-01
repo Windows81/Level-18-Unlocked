@@ -1,0 +1,1197 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    <META HTTP-EQUIV="refresh" Content="610;URL=/action/user/UserPrintJobSelectionAction">
+
+
+<html lang="en">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<head>
+	<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+	<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+	<title>Cloud Printing</title>
+	<link rel='stylesheet' type='text/css' href='/common/common.css.jsp' />
+	<link rel='stylesheet' type='text/css' href='/common/client.css.jsp' />
+	<link rel='stylesheet' type='text/css' href='/common/cloudUploadcss/bootstrap.min.css' />
+	<link rel='stylesheet' type='text/css' href='/common/a11y/a11y.css?v=15094' />
+	<link rel='shortcut icon' href='/user/favicon.ico' type='image/x-icon'/>
+	<script type="text/javascript" src="/common/cloudUploadjs/jquery-3.7.1.min.js"></script>
+	<script type="text/javascript" src="/common/cloudUploadjs/jquery-ui.min.js"></script>
+	<script type="text/javascript" src="/common/cloudUploadjs/bootstrap.min.js"></script>
+	<script type="text/javascript">
+		$(document).ready(function(){
+		});
+	</script>
+	<script>
+		(function(){try{document.documentElement.lang='en';}catch(e){}})();
+	</script>
+	<script defer src='/common/a11y/a11y.js?v=15094'></script>
+
+</head>
+
+
+<link rel="stylesheet" href="/common/cloudUploadcss/styles.css">
+<body>
+
+<a class='gp-a11y-skiplink' href='#main-content'>Skip to main content</a>
+<header id='gp-page-header'><div id='pageHeaderContainer'><div id='headerTitle'></div>
+<div id='bulletinBoardOuter' role='alert' style='position:absolute;top:5px;right:250px;padding:0px;width:325px;height:72px;background-color:transparent;'>
+	<div id='bulletinBoard' style='width:315px;height:62px;'>
+	</div>
+</div><div id='headerNavAndUserDataWebClient'><button class='button-header-brand button-logout' style='float: right; font-size: 14pt;' onclick='logoutUser()'><img alt=''  src="/images/button/logout.png"/>LOGOUT</button>
+</div>
+<div class='user-name'><img alt='user' src="/images/littleuser.png" width=15 height=15><span style='font-size: 13pt; margin-left: 8px;'>Ahmed Visualplugin</span></a></div></div>
+</header>
+<script type="application/javascript">
+function logoutUser() {
+	location.href="/action/secure/SSOLogin?customerID=csuf&logout=true";}
+$('document').ready(function() {
+	$('#dialog-logout-yes').on('click', function () {
+		$('#confirm-logout').modal("hide");
+	});
+});
+</script>
+
+<div id='bulletinBoardOuterMobile' style='padding-top: 16px; display: none; position:relative;padding:0px;width:100%;height:78px;background-color:transparent; display: none;'>
+	<div id='bulletinBoardMobile' style='width:315px;height:78px; margin-left: calc(50% - 157px);'>
+	</div>
+</div>
+<div class="webclient-tabs-wrap header"><div id="webclient-tab4" class="webclient-tab selected" aria-label="Selected tab: Add a Print Job" tabindex="4" onclick="location.href='/action/secure/SSOUploadAction'" title="Upload a file to the cloud"><span>Add a Print Job</span></div></div><script type="text/javascript">$('document').ready(function() {$('.webclient-tabs-wrap.header').css('padding-left', 'calc(50% - 78px)');$('.webclient-tabs-wrap.header .webclient-tab.selected').css('width', '148px');});
+
+$('document').ready(function() {$("#webclient-tab1").on("keypress",function(e) {if(e.which === 13) {$("#webclient-tab1").click();}});
+$("#webclient-tab2").on("keypress",function(e) {if(e.which === 13) {$("#webclient-tab2").click();}});
+$("#webclient-tab3").on("keypress",function(e) {if(e.which === 13) {$("#webclient-tab3").click();}});
+$("#webclient-tab4").on("keypress",function(e) {if(e.which === 13) {$("#webclient-tab4").click();}});
+});</script>
+<div id="userContainers">
+    <main id='main-content' tabindex='-1' role='main' class='majorContainer'>
+
+        
+        
+        
+        <h1 class="sr-only" id="page-title-h1-sso"
+            data-title-select-printer="Select a Printer"
+            data-title-upload="Upload a Document">Cloud Printing &mdash; Select a Printer</h1>
+        
+
+        
+        
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="container-upload-app container-error-messages">
+    <div class="row justify-content-md-center" id="error-message-box">
+        <div class="error-message-app" role="alert">
+            <span class="username-required">PrintName is required<br/></span>
+            <span class="enter-valid-url">Enter a Valid URL.<br/></span>
+            <span class="select-file">Select a File to Submit.<br/></span>
+            <span class="file-size">The file must be 100 MB or less.<br/></span>
+            <span class="empty-file">Empty file.<br/></span>
+            <span class="file-type-error">The accepted file formats are: PDF, DOC, DOCX, XLS, XLSX, TXT, LOG, PNG, JPEG,JPE, JIF, JFIF, JFI, HEIC, TIFF, TIF, WEBP, and GIF.<br/></span>
+            <span class="file-quantity"><span class="desktop-only">Drop Only 1 File.</span><span class="mobile-only">Select only 1 file.</span><br/></span>
+            
+            <span class="password-length">The ReleaseCode length must be between 4 and 10 characters.<br/></span>
+            
+            <span class="username-length">The PrintName length must be between 3 and 64 characters.<br/></span>
+            <span class="guest-email">Enter a valid e-mail<br/></span>
+            <span class="excel-file">We are unable to process <i id="excel-file-name"></i>. Please save it as PDF and then, submit.<br/></span>
+            
+            <span class="one-method-error">Please use only one method: a file OR a URL, not both.<br/></span>
+        </div>
+    </div>
+</div>
+
+<div class="container-upload-app first-step-uploading row justify-content-md-center" style="display: none" id="first-step-uploading">
+    <div class="upload-file-section-wrap first-step-uploading-content upload-file-section-wrap-color">
+            <span class="upload-section-title guest-info-fields">
+                
+            </span>
+
+        <div class="row dialog-row justify-content-center"
+             style="display: none">
+            <input type="text" title="PrintName" class="form-control login-fields" id="u-guest" maxlength="64"
+                   name="u-guest" autocomplete="off"
+                   placeholder="PrintName"
+                   value="VisualPlugin@csu.fullerton.edu">
+        </div>
+        <span id="username-no-special-characters" class="field-error"
+              style="display: none;">PrintName can have [a-Z], [0-9], or [@._-]</span>
+        <div class="row dialog-row justify-content-center"
+             style="display: none">
+            
+            <input type="text" oninput="turnOnPasswordStyle()"
+                   class="form-control login-fields"
+                   id="p-guest" aria-label="The ReleaseCode length must be between 4 and 10 digits."
+                   maxlength="10"
+                   name="p-guest" autocomplete="off"
+                   placeholder="ReleaseCode"
+                   value="">
+            
+            <span>The ReleaseCode length must be between 4 and 10 digits.</span>
+            
+            
+            
+        </div>
+        <span id="passcode-only-numeric" class="field-error" role="alert"
+              style="display: none;">ReleaseCode must be numeric [0-9]</span>
+        <span id="passcode-only-alphanumeric" class="field-error" role="alert"
+              style="display: none;">ReleaseCode is alphanumeric [0-9] or [a-Z]</span>
+
+        
+
+        <div class="row justify-content-center continue">
+            <input id="continue-uploading" type="button" data-dismiss="modal" name="ok" value="CONTINUE"
+                   class="btn btn-netzcore-dark btn-block btn-netzcore-dark-color"/>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="confirm-email" data-backdrop="static"
+     data-keyboard="false">
+    <div class="modal-dialog modal-sm" role="dialog" aria-labelledby="confirm-email-title">
+        <div class="modal-content">
+            <div class="modal-body text-center">
+                <div class="row dialog-row justify-content-center" id="confirm-email-title">
+                    <span>
+                        Is this e-mail correct?<br>You must ensure address is correct in order to receive the release information.
+                    </span>
+                    <span id="email-confirmation" style="font-weight: bold">
+
+                    </span>
+                </div>
+                <div class="row justify-content-center" style="margin-top: 16px;">
+
+                    <input id="dialog-yes" type="button" name="yes" value="Yes"
+                           class="btn btn-netzcore-dark element-center btn-submit-upload-app"
+                           style="min-width: 64px; margin: 0;"/>
+
+                    <input id="dialog-no" type="button" name="no" value="No"
+                           class="btn btn-netzcore-dark element-center btn-submit-upload-app"
+                           style="min-width: 64px; margin: 0 0 0 16px;"/>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--
+    Step 0: Site / Printer selection for SSO users.
+    This mirrors the non-SSO Cloud Printing login page layout with left sidebar and right content area.
+-->
+
+<div class="login-fields-wrap" id="location-selection-step" style="display: block;">
+    <div style="width: 100%;">
+        <div class="row justify-content-md-center" id="site-location-logo-top" style="display:none;"></div>
+        <!-- Customer name section hidden per user request -->
+        <!-- <div class="location-details-title" tabindex="3" role="banner">Welcome to&nbsp;<span id="location-details-customer"></span></div> -->
+    </div>
+    <div class="login-fields-wrap-content">
+
+        <!-- Left column: Site/Printer selection -->
+        <div class="col-sm-3-app align-center box-login">
+
+            <!-- Site label and select (shown when multiple sites are available) -->
+            
+            <div id="customer-site-selection-wrapper" style="display: none">
+                <div class="row">
+                    <span id="customer-id-param-desc">CSU Fullerton</span>
+                </div>
+
+                <div class="row justify-content-md-center">
+                    <label for="site-select" id="input-label-login-site-select"
+                           class="input-label-login">Select Your Branch</label>
+                </div>
+
+                <div class="row selectdiv" id="siteSelectDiv">
+                    
+                    <select id="site-select" class="form-control margin-bottom-16"></select>
+                    <span class="after"></span>
+                    <span id="site-select-desc"></span>
+                </div>
+            </div>
+
+            <!-- Printer label and select -->
+            <div class="row justify-content-md-center">
+                <label for="device-id-select" id="input-label-login-select"
+                       class="input-label-login">Choose Your Printer</label>
+                <span id="input-label-login-select-name"
+                      class="input-label-login" style="display: none;">Print Destination</span>
+
+                <div id="loading-icon-location" class="loading-home-location"></div>
+            </div>
+
+            <div class="row selectdiv" id="printerSelectDiv">
+                
+                <select id="device-id-select" name="deviceID" class="form-control margin-bottom-16"></select>
+                <span class="after"></span>
+                <span id="device-id-param-desc"></span>
+            </div>
+
+            <!-- Continue button - shown after printer is selected -->
+            <div class="row justify-content-md-center" id="continue-button-row" style="display: none; margin-top: 16px;">
+                <input id="continue-to-upload" type="button" value="Upload a Document"
+                       class="btn btn-netzcore-dark btn-block element-center" style="max-width: 200px;"/>
+            </div>
+
+            <!-- Powered by GoPrint -->
+            <div id="powered-by">
+                <span>Powered by</span>
+                <div></div>
+            </div>
+        </div>
+
+        <!-- Right column: Location info and instructions -->
+        <!-- Location box hidden per user request -->
+        <!--
+        <div class="box-login-sides-wrap">
+            <div class="box-login-sides">
+                <div id="site-location-logo"></div>
+                <a id="location-details-location-text" class="location-details-text" style="width: unset;" target="_blank" title="Printer location website"></a>
+                <div id="location-details-address-group">
+                    <span id="location-details-address" class="location-details-label">Address</span>
+                    <span id="location-details-address-text" class="location-details-text"></span>
+                </div>
+            </div>
+        </div>
+        -->
+
+        <div class="col-sm-3-app" id="box-login-desktop-support"></div>
+
+        <div class="box-login-sides-wrap">
+            <div class="box-login-sides">
+                <span id="location-details-instruction" class="location-details-label">Information</span>
+                <!-- Version text removed, only instructions displayed -->
+                <span id="location-details-instruction-text" class="location-details-text"></span>
+                <span id="location-details-message-text" class="location-details-text location-details-message"></span>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!--
+    Step 1: Actual upload UI. Hidden until Continue button is clicked.
+    We reuse existing isGuest logic, but also require a chosen deviceID.
+-->
+<div class="container-upload-app" id="second-step-uploading" style="display: none;">
+
+    
+    <div style="text-align: right; padding: 0 8px 4px 8px; line-height: 1;">
+        <button type="button" id="choose-printer-button"
+                class="btn btn-link"
+                style="padding: 0; font-size: 14px; text-decoration: none; border: 0; background: transparent;">
+            <span aria-hidden="true">&laquo;</span>
+            Choose a Printer
+        </button>
+    </div>
+
+    
+    <p id="upload-method-instruction" style="width: 100%; text-align: center; font-size: 11pt; font-weight: normal; margin: 4px 0 12px 0;">Choose one method: browse for a file, drag and drop a file, or enter a URL.</p>
+
+    <div class="row justify-content-md-center">
+
+        
+        <div class="upload-file-section-wrap browse-file upload-file-section-wrap-color" id="upload-file-wrap" >
+            <h2 id="browse-section-heading" class="upload-section-title upload-section-title-color">Browse for a File</h2>
+            <span class="max-file-size">Maximum file size:&nbsp;100 MB</span>
+            
+            <div class="content">
+                
+                <button type="button" class="desktop-only btn btn-netzcore-dark btn-block label-select-files btn-netzcore-dark-color" id="select-files-button" aria-labelledby="browse-section-heading select-files-button">Click Here to Browse</button>
+                <button type="button" class="mobile-only btn btn-netzcore-dark btn-block label-select-files btn-netzcore-dark-color" id="select-files-button-tap" style="width: 100%;" aria-labelledby="browse-section-heading select-files-button-tap">Press Here to Browse</button>
+                <input id="file-upload" type="file" tabindex="-1" aria-hidden="true" title="Press Here to Browse"
+                        accept=".pdf,.jpg,.jpeg,.jpe,.jif,.jfif,.jfi,.png,.gif,.doc,.docx,.html,.htm,.xls,.xlsx,.bmp,.txt,.log,.heic,.tiff,.tif,.webp,
+                       .dot,.dotx,.docm,.rtf,.wpd,.xlsm,.xlsb,.xlt,.xltx,.xltm,.csv, .pptx, .ppt, .DOCX, .XLSX, .CSV,.PPTX,
+                       .pptm,.pps,.ppsx,.ppsm,.pot,.potx,.odt,.odp,.ods,.JPG,.JPEG,.bmp">
+                <!--<span class="upload-or">OR</span> -->
+            </div>
+        </div>
+
+        <span class="break-line"></span>
+        <span class="break-line"></span>
+
+        <div id="url-container-app" class="upload-file-section-wrap upload-file-section-wrap-color" style="margin-bottom: 0">
+            <!--<span class="img-drag-drop"></span> -->
+            <!--<span class="enter-url-message">Enter a URL</span> -->
+            <span id="website-url-label" for="website-url" class="upload-section-title upload-section-title-color">Enter a URL</span>
+            <input id="website-url" type="text" aria-label="Enter a URL" placeholder="e.g. https://www.google.com"/>
+        </div>
+
+        <span class="break-line"></span>
+        <span class="break-line"></span>
+
+        <!--
+            <div class="type-website-wrap">
+                <label id="website-url-label" for="website-url" class="input-label-upload-app">Enter a URL</label>
+                <input id="website-url" type="text" placeholder="e.g. https://www.google.com"/>
+                <span class="upload-or desktop-only">OR</span>
+            </div>
+
+            -->
+
+        <span class="break-line"></span>
+
+        
+        <div id="upload-container-app" class="upload-file-section-wrap-color" style="margin-top: 18px;"
+             tabindex="0" role="button"
+             aria-label="Drag and drop a file here, or activate to browse for a file">
+
+            <div class="content">
+                <div class="not-selected mobile-only">
+                    <span class="no-files-selected upload-section-title-color">No File Selected</span>
+                </div>
+
+                <div class="not-selected desktop-only">
+                    <!--<span class="img-drag-drop"></span> -->
+                    <span class="no-files-selected upload-section-title-color">Drag and Drop a File Here</span>
+                </div>
+
+                <div class="selected">
+                    <div class="file-selected-container">
+
+                        <span class="type"></span>
+                        <div id="file-type" class="file-type">
+                        </div>
+                        <div class="description">
+                            <b id="file-selected-name"></b>
+                            <div>(<span id="file-selected-size"></span> Kb)</div>
+
+                        </div>
+                    </div>
+                    <div class="desktop-only message upload-section-title-color">Drag and Drop Your File Here to replace existing file</div>
+                </div>
+            </div>
+        </div>
+
+        <span class="break-line"></span>
+
+        
+
+        <span class="break-line"></span>
+
+        
+        
+        
+        <div id="more-settings" style="display: block">
+            <button type="button" class="label-more-settings-btn col-sm-6" id="more-settings-toggle" aria-expanded="true" aria-controls="hidden-part" style="background: transparent; border: 0; padding: 0; cursor: pointer;"><span id="more-settings-toggle-label">Additional Settings</span> <span aria-hidden="true">-</span></button>
+        </div>
+
+        
+        <div id="hidden-part" role="group" aria-labelledby="more-settings-toggle-label" style="display: block;">
+
+            <div class="upload-field number-copies"
+                 style="display: block">
+                
+                <label for="number-copies" class="input-label-upload-app upload-section-title-color">Copies</label>
+                
+                <div class="number-selector">
+                    <button type="button" id="number-copies-decrease"
+                            aria-label="Decrease copies"
+                            style="display:block; float:left; width:48px; height:48px; line-height:48px; background-color:#007acc; color:#FFF; font-weight:bold; text-align:center; border:0; border-radius:24px; cursor:pointer; margin-left:8px; margin-right:8px; font-size:28px; padding:0;">-</button><input type="number" onkeypress="removeNonNumeric(event);"
+                                                               class="form-control login-fields" name="number-copies"
+                                                               id="number-copies" maxlength="1000" placeholder=""
+                                                               value="1" required/><button type="button" id="number-copies-increase"
+                            aria-label="Increase copies"
+                            style="display:block; float:left; width:48px; height:48px; line-height:48px; background-color:#007acc; color:#FFF; font-weight:bold; text-align:center; border:0; border-radius:24px; cursor:pointer; margin-left:8px; margin-right:8px; font-size:28px; padding:0;">+</button>
+                </div>
+            </div>
+
+            <div class="upload-field" id="pages-range"
+                 style="display: block">
+                <label class="input-label-upload-app upload-section-title-color" for="page-range">Pages</label>
+                
+                <input type="text" class="form-control login-fields" id="page-range" autocomplete="off" name="page-range" maxlength="50" placeholder="e.g. 1-6, 9, 11-14" aria-describedby="page-range-hint"/>
+                <span id="page-range-hint" class="sr-only">Accepts a single page, a range, or a list — e.g. 1, 1-6, 1,3,9-11</span>
+                <span id="page-range-format" class="field-error"
+                      style="display: none;">Accepts a single page, a range, or a list — e.g. 1, 1-6, 1,3,9-11</span>
+            </div>
+
+            <div class="upload-field" id="color-field" style="display: none">
+                
+                <div class="pages-radio-upload col-sm-8" role="radiogroup"
+                     aria-label="Color mode">
+                    <label id="color-wrap" class="container ">Color
+                        <input type="radio" name="color" id="color"  value="color">
+                        <span class="checkmark"></span>
+                        <span class="btn-colour-icon icon-colour"></span>
+                    </label>
+                    <label id="monochrome-wrap" class="container">Monochrome
+                        <input type="radio" name="color" id="monochrome" checked value="monochrome">
+                        <span class="checkmark"></span>
+                        <span class="btn-colour-icon icon-monochrome"></span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="upload-field" id="duplex-field" style="display: block">
+                <div class="pages-radio-upload col-sm-8">
+                    <label class="container">Duplex
+                        <input type="checkbox" name="duplex" id="duplex" >
+                        <span class="checkmark"></span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <span class="break-line"></span>
+
+        
+        <button id="submit-file" type="button" class="btn btn-netzcore-dark element-center btn-submit-upload-app btn-netzcore-dark-color">Submit</button>
+    </div>
+
+    <input type="hidden" name="file" id="file-content"/>
+    <input type="hidden" name="isGuest" id="isGuest" value="false" />
+    <input type="hidden" name="isSSO" id="isSSO" value="true" />
+
+    <script type="text/javascript">
+        console.log("SSO Upload Page Debug:");
+        console.log("isGuest value:", "false");
+        console.log("isSSO value:", "true");
+        console.log("username:", "VisualPlugin@csu.fullerton.edu");
+        console.log("token isSSOUser:", true);
+    </script>
+    <input type="hidden" name="username" id="username" value="VisualPlugin@csu.fullerton.edu" />
+    <input type="hidden" name="passcode" id="passcode" value="" />
+    <input type="hidden" name="deviceID" id="deviceID" value="47880448"/>
+    <input type="hidden" name="submitID" id="submitID" value="" />
+    <input type="hidden" name="cloudPID" id="cloudPID" value="" />
+    <input type="hidden" name="minPasscode" id="minPasscode" value="4"/>
+    <input type="hidden" name="maxPasscode" id="maxPasscode" value="10"/>
+    <input type="hidden" id="maxFileSize" value="1.1010048E8"/>
+    <input type="hidden" id="isSendGuestCode" value="false" />
+    <input type="hidden" id="isHoldForPrintJob" value="false" />
+    <input type="hidden" name="sessionID" id="sessionID" value="node01qi3dluhsnqiucen2o3aktbo324767323238917" />
+    <input type="hidden" id="please_wait_processing_2_msg" value="Please wait... processing..." />
+    <input type="hidden" id="uploading_colon" value="Uploading:" />
+</div>
+
+<script type="application/javascript">
+    let isSubmiting = false;
+    let hasConfirmedEmail = false;
+
+    $('document').ready(function() {
+
+        
+
+        $("#continue-uploading").on("click", function () {
+            preContinueUploading();
+        });
+
+        $('#email-guest').on("keydown",function (e) {
+            if (e.which == 13) {
+                $('#guest-user-password').modal('hide');
+                preContinueUploading();
+                // uploadGuest();
+                return false;
+            }
+        });
+
+        $('#select-files-button').on("keydown",function (e) {
+            if (e.which == 13) {
+                $('#file-upload').click();
+            }
+        });
+
+        $('#select-files-button-tap').on("keydown",function (e) {
+            if (e.which == 13) {
+                $('#file-upload').click();
+            }
+        });
+
+        $('#submit-file').on('click', function() {
+
+            let hasError = false;
+            isSubmiting = true;
+            $(".error-message, .error-message-app").slideUp();
+            $(".error-message .username-required, .error-message-app .username-required").hide();
+            $(".error-message .enter-valid-url, .error-message-app .enter-valid-url").hide();
+            $(".error-message .select-file, .error-message-app .select-file").hide();
+            $(".error-message .file-type-error, .error-message-app .file-type-error").hide();
+            $(".error-message .file-quantity, .error-message-app .file-quantity").hide();
+            $(".error-message .password-length, .error-message-app .password-length").hide();
+            $(".error-message .username-length, .error-message-app .username-length").hide();
+            $(".error-message .empty-file, .error-message-app .empty-file").hide();
+            $(".error-message .guest-email, .error-message-app .guest-email").hide();
+            $(".error-message .file-size, .error-message-app .file-size").hide();
+            $(".error-message .excel-file, .error-message-app .excel-file").hide();
+            $(".error-message .one-method-error, .error-message-app .one-method-error").hide();
+
+            // WI 4051 safety net: mutual exclusivity in function.js should make this unreachable,
+            // but guard the submit path anyway in case both a file AND a URL are somehow present.
+            if (fileUpload !== undefined && $("#website-url").val().trim() !== "") {
+                $(".error-message .one-method-error, .error-message-app .one-method-error").show();
+                $("#loading").modal('hide');
+                $('html, body').animate({
+                    scrollTop: $("#error-message-box").offset().top
+                }, 1000);
+                $(".error-message, .error-message-app").slideUp().slideDown();
+                return;
+            }
+
+            if (fileUpload == undefined && $("#website-url").val() == "") {
+                $(".error-message .select-file, .error-message-app .select-file").show();
+                hasError = true;
+            }
+
+            if (fileUpload !== undefined && fileUpload.size > $("#maxFileSize").val()) {
+                $(".error-message .file-size, .error-message-app .file-size").show();
+                hasError = true;
+            }
+
+            if (fileUpload !== undefined && fileUpload.size === 0) {
+                $(".error-message .empty-file, .error-message-app .empty-file").show();
+                hasError = true;
+            }
+
+            if ($("#isSendGuestCode").val() === "true" && (!isEmailValid($("#email-guest").val()) || ($("#email-guest").val()) == "")   && $("#send-release-code:checked").length == 1) {
+                $(".error-message .guest-email, .error-message-app .guest-email").show();
+
+                hasError = true;
+            }
+
+            if($('#isGuest').val() == undefined || $('#isGuest').val() == "false") {
+
+                if ($('#showGuestAndPassCode').val() === 'true' && $("#username").val() == "") {
+                    $(".error-message .username-required, .error-message-app .username-required").show();
+                    hasError = true;
+                }
+
+                if ($('#showGuestAndPassCode').val() === 'true' && $("#username").val() == "" && $("#website-url").val() != "" && !isUrlValid($("#website-url").val())) {
+                    $(".error-message .username-required, .error-message-app .username-required").show();
+                    $(".error-message .select-file, .error-message-app .enter-valid-url").show();
+                    hasError = true;
+                } else if ($("#website-url").val() != "" && !isUrlValid($("#website-url").val())) {
+                    $(".error-message .select-file, .error-message-app .enter-valid-url").show();
+                    hasError = true;
+                }
+
+                if ($("#website-url").val() === "") {
+                    if ($('#showGuestAndPassCode').val() === 'true' && fileUpload == undefined) {
+                        $(".error-message .select-file, .error-message-app .select-file").show();
+                        hasError = true;
+                    } else if (fileUpload !== undefined && fileUpload.size > $("#maxFileSize").val()) {
+                        $(".error-message .file-size, .error-message-app .file-size").show();
+                        hasError = true;
+                    } else if (fileUpload === undefined || fileUpload.size === 0) {
+                        $(".error-message .empty-file, .error-message-app .empty-file").show();
+                        hasError = true;
+                    }
+                }
+            }
+
+            if(hasError) {
+                $("#loading").modal('hide');
+                $('html, body').animate({
+                    scrollTop: $("#error-message-box").offset().top
+                }, 1000);
+                $(".error-message, .error-message-app").slideUp().slideDown();
+            }else if(!hasConfirmedEmail && $("#send-release-code:checked").length == 1) {
+                // remove the z-index of the choose file button to not interfer on the dialog click
+                $("#file-upload").css("z-index", "0");
+                $("#email-confirmation").html($("#email-guest").val());
+                $("#confirm-email").modal("show");
+            } else {
+                $("#file-upload").css("z-index", "9999");
+                if(isSubmiting) {
+                    if($('#isGuest').val() == undefined || $('#isGuest').val() == "false") {
+                        $(".error-message, .error-message-app").slideUp();
+                        if ($("#website-url").val() === "") {
+                            uploadFile(false);
+                        } else {
+                            validateURL(false);
+                        }
+                    } else {
+                        uploadGuest();
+                    }
+                } else {
+                    continueUploading();
+                }
+            }
+        });
+
+        $('#dialog-yes').on('click', function () {
+            hasConfirmedEmail = true;
+
+            if(isSubmiting) {
+                if($('#isGuest').val() == undefined || $('#isGuest').val() == "false") {
+                    $(".error-message, .error-message-app").slideUp();
+                    if ($("#website-url").val() === "") {
+                        uploadFile(false);
+                    } else {
+                        validateURL(false);
+                    }
+                } else {
+                    uploadGuest();
+                }
+            } else {
+                continueUploading();
+            }
+
+            $('#confirm-email').modal("hide");
+        });
+
+        $('#dialog-no').on('click', function () {
+            hasConfirmedEmail = false;
+            $("#email-guest").focus();
+            $('#confirm-email').modal("hide");
+        });
+    });
+
+
+    function preContinueUploading() {
+        let hasError = false;
+
+        $(".error-message, .error-message-app").slideUp();
+        $(".error-message .username-required, .error-message-app .username-required").hide();
+        $(".error-message .select-file, .error-message-app .enter-valid-url").hide();
+        $(".error-message .select-file, .error-message-app .select-file").hide();
+        $(".error-message .file-size, .error-message-app .file-size").hide();
+        $(".error-message .file-type-error, .error-message-app .file-type-error").hide();
+        $(".error-message .file-quantity, .error-message-app .file-quantity").hide();
+        $(".error-message .password-length, .error-message-app .password-length").hide();
+        $(".error-message .username-length, .error-message-app .username-length").hide();
+        $(".error-message .empty-file, .error-message-app .empty-file").hide();
+        $(".error-message .guest-email, .error-message-app .guest-email").hide();
+        $(".error-message .excel-file, .error-message-app .excel-file").hide();
+
+        if ($('#showGuestAndPassCode').val() === 'true' && ($('#u-guest').val().length < 3 || $('#u-guest').val().length > 64)) {
+            $(".error-message .username-length, .error-message-app .username-length").show();
+
+            hasError = true;
+        }
+
+        if($('#guest-passcode-option').val() === "true"
+            && ($('#p-guest').val() === "" || ($('#p-guest').val().length > 0 && $('#p-guest').val().length < $("#minPasscode").val()))) {
+            $(".error-message .password-length, .error-message-app .password-length").show();
+
+            hasError = true;
+        }
+
+        if($("#isSendGuestCode").val() === "true" && !isEmailValid($("#email-guest").val()) && $("#send-release-code:checked").length == 1) {
+            $(".error-message .guest-email, .error-message-app .guest-email").show();
+
+            hasError = true;
+        }
+
+        if(hasError) {
+            $("#loading").modal('hide');
+            $('html, body').animate({
+                scrollTop: $("#error-message-box").offset().top
+            }, 1000);
+            $(".error-message, .error-message-app").slideUp().slideDown();
+        }else if(!hasConfirmedEmail && $("#send-release-code:checked").length == 1) {
+            // remove the z-index of the choose file button to not interfer on the dialog click
+            $("#file-upload").css("z-index", "0");
+            $("#email-confirmation").html($("#email-guest").val());
+            $("#confirm-email").modal("show");
+        } else {
+            $("#file-upload").css("z-index", "9999");
+            if(isSubmiting) {
+                if($('#isGuest').val() == undefined || $('#isGuest').val() == "false") {
+                    $(".error-message, .error-message-app").slideUp();
+
+                    if ($("#website-url").val() === "") {
+                        uploadFile(false);
+                    } else {
+                        validateURL(false);
+                    }
+                } else {
+                    uploadGuest();
+                }
+            } else {
+                continueUploading();
+            }
+        }
+    }
+
+    function continueUploading() {
+
+        let hasError = false;
+        $(".error-message .username-required, .error-message-app .username-required").hide();
+        $(".error-message .select-file, .error-message-app .enter-valid-url").hide();
+        $(".error-message .select-file, .error-message-app .select-file").hide();
+        $(".error-message .file-size, .error-message-app .file-size").hide();
+        $(".error-message .file-type-error, .error-message-app .file-type-error").hide();
+        $(".error-message .file-quantity, .error-message-app .file-quantity").hide();
+        $(".error-message .password-length, .error-message-app .password-length").hide();
+        $(".error-message .username-length, .error-message-app .username-length").hide();
+        $(".error-message .empty-file, .error-message-app .empty-file").hide();
+        $(".error-message .guest-email, .error-message-app .guest-email").hide();
+        $(".error-message .excel-file, .error-message-app .excel-file").hide();
+
+        if ($('#showGuestAndPassCode').val() === 'true' && ($('#u-guest').val().length < 3 || $('#u-guest').val().length > 64)) {
+            $(".error-message .username-length, .error-message-app .username-length").show();
+
+            hasError = true;
+        }
+
+        if($('#guest-passcode-option').val() === "true"
+            && ($('#p-guest').val() === "" || ($('#p-guest').val().length > 0 && $('#p-guest').val().length < $("#minPasscode").val()))) {
+            $(".error-message .password-length, .error-message-app .password-length").show();
+
+            hasError = true;
+        }
+
+        if($("#isSendGuestCode").val() === "true" && !isEmailValid($("#email-guest").val()) && $("#send-release-code:checked").length == 1) {
+            $(".error-message .guest-email, .error-message-app .guest-email").show();
+
+            hasError = true;
+        }
+
+        if(hasError) {
+            $("#loading").modal('hide');
+            $('html, body').animate({
+                scrollTop: $("#error-message-box").offset().top
+            }, 1000);
+            $(".error-message, .error-message-app").slideUp().slideDown();
+        }else {
+            $(".error-message, .error-message-app").slideUp();
+
+            $("#first-step-uploading").slideUp(500);
+            $("#second-step-uploading").slideDown(500);
+            $('html, body').animate({
+                scrollTop: $("#second-step-uploading").offset().top
+            }, 1000);
+
+            // ADA fix (QA v5 ENG-001): this is a SAME-DOCUMENT step flip (URL never changes), so the
+            // load-time read-aloud arm logic in a11y.js never sees it â re-arm/sweep the newly-visible
+            // upload step now, from inside the click's own call stack, so the gesture is still fresh.
+            if (window.GoPrintA11y && GoPrintA11y.pageChanged) { GoPrintA11y.pageChanged(); }
+        }
+
+
+        if($("#select-files-button").height() > 48) {
+            $("#select-files-button span").css("line-height", "24px");
+            $("#upload-file-wrap").css("height", "168px");
+        } else {
+            $("#upload-file-wrap").css("height", "158px");
+        }
+    }
+</script>
+
+<script type="text/javascript">
+    // SSO Cloud Printing: initialize site/printer selection so that choosing a printer shows Continue button
+    $(function () {
+        // When a printer is selected, sync hidden fields and show Continue button
+        $('#device-id-select').on('change', function () {
+            var deviceID = $('#device-id-select').val();
+            if (deviceID && deviceID !== '') {
+                $('#deviceIDParam').val(deviceID);
+                $('#deviceID').val(deviceID);
+
+                if ($('#site-select').length > 0) {
+                    var siteCode = $('#site-select').val();
+                    if (siteCode && siteCode !== '') {
+                        $('#siteCodeParam').val(siteCode);
+                    }
+                }
+
+                // Show Continue button instead of immediately showing upload section
+                $('#continue-button-row').slideDown(300);
+            } else {
+                // Hide Continue button if no printer selected
+                $('#continue-button-row').slideUp(300);
+            }
+        });
+
+        // When Continue button is clicked, hide selection and show upload section
+        $('#continue-to-upload').on('click', function () {
+            var deviceID = $('#device-id-select').val();
+            if (deviceID && deviceID !== '') {
+                // Hide the location selection step
+                $('#location-selection-step').slideUp(500, function() {
+                    // Show the upload section after hiding selection
+                    $('#second-step-uploading').slideDown(500);
+
+                    // ADA fix (QA v5 ENG-001): SAME-DOCUMENT step flip, URL never changes â re-arm/
+                    // sweep the now-visible upload step (a11y.js's load-time arm logic never sees this).
+                    if (window.GoPrintA11y && GoPrintA11y.pageChanged) { GoPrintA11y.pageChanged(); }
+                });
+
+                // ADA fix (WI 3778 / ENG-013): the page h1 (ssoCloudPrintingUpload.jsp) opens with
+                // the printer-selection step's title; flip it to the upload step's title now that
+                // #second-step-uploading is becoming the visible step.
+                var $pageTitleH1Sso = $('#page-title-h1-sso');
+                if ($pageTitleH1Sso.length) {
+                    // em dash escaped: page served without charset; a raw one mojibakes in TTS
+                    $pageTitleH1Sso.text('Cloud Printing \u2014 ' + $pageTitleH1Sso.data('title-upload'));
+                }
+            }
+        });
+
+        // "Choose a Printer" button on the upload page: return to the branch/printer
+        // selection step. Counterpart of #continue-to-upload above. Does NOT navigate
+        // (avoids a full reload that would lose the SSO session context).
+        $('#choose-printer-button').on('click touchstart', function () {
+            $('#second-step-uploading').slideUp(500, function() {
+                $('#location-selection-step').slideDown(500);
+                $('html, body').animate({
+                    scrollTop: $('#location-selection-step').offset().top
+                }, 500);
+
+                // ADA fix (QA v5 ENG-001): the mirrored BACK flip is just as invisible to a11y.js's
+                // load-time arm logic as the forward one â re-arm/sweep the re-shown selection step.
+                if (window.GoPrintA11y && GoPrintA11y.pageChanged) { GoPrintA11y.pageChanged(); }
+            });
+
+            // ADA fix (WI 3778 / ENG-013): flip the h1 back to the printer-selection step's title
+            // since #location-selection-step is becoming the visible step again.
+            var $pageTitleH1Sso = $('#page-title-h1-sso');
+            if ($pageTitleH1Sso.length) {
+                $pageTitleH1Sso.text('Cloud Printing \u2014 ' + $pageTitleH1Sso.data('title-select-printer'));
+            }
+        });
+
+        // When a site is selected, filter printers for that site
+        $('#site-select').on('change', function () {
+            var siteKey = $('#site-select').val();
+            if (siteKey) {
+                $('#siteCodeParam').val(siteKey);
+                // Hide Continue button first, then ssoFillDevicesForSite will show it if appropriate
+                $('#continue-button-row').hide();
+                // Filter printers by selected site (similar to non-SSO updateDeviceSelect)
+                if (typeof ssoFillDevicesForSite === 'function') {
+                    ssoFillDevicesForSite(siteKey);
+                }
+            }
+        });
+
+        // If a single printer is auto-populated, show Continue button
+        if ($('#device-id-select').length > 0 && $('#device-id-select option').length === 1) {
+            var autoDeviceID = $('#device-id-select').val();
+            if (autoDeviceID && autoDeviceID !== '') {
+                $('#deviceIDParam').val(autoDeviceID);
+                $('#deviceID').val(autoDeviceID);
+                $('#continue-button-row').css('display', 'flex');
+            }
+        }
+    });
+</script>
+
+
+        <!-- Parameters used by shared Cloud Printing JS (function.js) and location services -->
+        <input type="hidden" name="deviceIDParam" id="deviceIDParam" value="47880448"/>
+        <input type="hidden" name="siteCodeParam" id="siteCodeParam" value="csuf-pln1"/>
+        <input type="hidden" name="customerIDParam" id="customerIDParam" value="csuf"/>
+        <input type="hidden" name="allCustomers" id="allCustomers" value=""/>
+
+        <!-- Language for location service (getPrintLocations reads #language, not #languageID) -->
+        <input type="hidden" name="languageID" id="languageID" value="1"/>
+        <input type="hidden" name="language" id="language" value="1"/>
+
+        <!-- Location and count fields required by getPrintLocations() -->
+        <input id="location-longitude" type="hidden" name="location-longitude" value=""/>
+        <input id="location-latitude" type="hidden" name="location-latitude" value=""/>
+        <input id="site-location-latitude" type="hidden" name="site-location-latitude" value=""/>
+        <input id="site-location-longitude" type="hidden" name="site-location-longitude" value=""/>
+        <input id="location-elevation" type="hidden" name="location-elevation" value="0"/>
+        <input id="location-count" type="hidden" name="location-count" value="12"/>
+
+        <!-- Cloud printing feature flag; controls whether getPrintLocations() is invoked -->
+        <input id="isCloudPrinting" type="hidden" name="isCloudPrinting" value="true"/>
+
+        <!-- SSO flow flag; prevents getPrintLocations() from being called since we use populateLocationFromDeviceParams -->
+        <input id="isSSOFlow" type="hidden" name="isSSOFlow" value="true"/>
+
+        <!-- Existing flags controlling guest/passcode and payment behavior -->
+        <input type="hidden" name="showGuestAndPassCode" id="showGuestAndPassCode"
+               value="false"/>
+        <input type="hidden" name="guest-passcode-option" id="guest-passcode-option"
+               value="false"/>
+        <input type="hidden" name="isHoldForPayment" id="isHoldForPayment" value="false"/>
+
+    </main>
+
+</div>
+<div class="modal fade" id="loading" tabindex="-1" role="dialog" aria-labelledby="loadingDialog-title" data-backdrop="static"
+     data-keyboard="false">
+    <div class="modal-dialog modal-sm" role="dialog">
+        <div class="modal-content">
+            <div class="modal-body text-center">
+                <div class="loader"></div>
+                <div class="loader-txt" id="loadingDialog-title">
+                    <h5>Please wait... uploading...
+                    </h5>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="processing" tabindex="-1" role="dialog" aria-labelledby="processingDialog-title" data-backdrop="static"
+     data-keyboard="false">
+    <div class="modal-dialog modal-sm" role="dialog">
+        <div class="modal-content">
+            <div class="modal-body text-center">
+                <div class="loader"></div>
+                <div class="loader-txt" id="processingDialog-title">
+                    <h5>Please wait... processing...
+                    </h5>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="modal fade" id="successDialog-app" role="alertdialog" aria-modal="true" aria-labelledby="successDialog-app-title" aria-describedby="successDialog-app-description" tabindex="-1">
+    <div class="modal-dialog modal-sm" role="document">
+        <div class="modal-content">
+            <div class="modal-body text-center">
+
+                <div class="row dialog-row justify-content-center">
+                    <span class="img-success" aria-hidden="true"></span>
+                </div>
+                <div class="row dialog-row justify-content-center" id="successDialog-app-title">
+                    <h5 class="file-has-been-processed">File<span id="job-status"></span>
+                    </h5>
+
+                    <div id="guest-no-username">
+                        
+                        <h6 style="margin-bottom: 16px;">
+                            
+                            Use the following ReleaseCode to obtain your document.
+                            
+                        </h6>
+                        <span class="reference-number"><b id="reference-number"></b></span><br/>
+                        
+                    </div>
+                    <div id="guest-with-username">
+                        
+                            <h6 style="margin-bottom: 16px;">Use the PrintName provided to obtain your document.
+                                
+                            </h6>
+                    </div>
+                    <div id="guest-no-username-with-passcode">
+                        <h6 style="margin-bottom: 16px;">
+                            Use the ReleaseCode provided to obtain your document.
+                        </h6>
+                    </div>
+
+                    <div id="success-job-details">
+                        <!--<h6>Number of Copies:<b id="number-copies-response"></b></h6>-->
+                        <h6>Total Pages: <b id="total-pages"></b></h6>
+                        <!--<h6>Color Pages:<b id="color-pages"></b></h6>
+                        <h6>Total Cost:<b id="total-cost"></b></h6>-->
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    
+                    <h6 style="width: 100%; margin-bottom: 16px; font-weight: bold;" id="successDialog-app-description">
+                        Add another print job?
+                    </h6>
+
+                    <input id="upload-another-document" type="button" name="upload-another-document" value="Yes"
+                           aria-label="Yes"
+                           class="btn btn-netzcore-dark element-center btn-submit-upload-app btn-netzcore-dark-color"
+                           style="min-width: 72px"/>
+
+                    <input id="go-to-home" type="button" name="go-to-home" value="No"
+                           aria-label="No"
+                           class="btn btn-netzcore-dark element-center btn-submit-upload-app btn-netzcore-dark-color"
+                           style="min-width: 72px"/>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="failDialog">
+    <div class="modal-dialog modal-sm" role="dialog" aria-labelledby="failDialog-app-title">
+        <div class="modal-content">
+            <div class="modal-body text-center">
+                <div class="row dialog-row justify-content-center">
+                    <span class="img-error"></span>
+                </div>
+                <div class="row dialog-row justify-content-center" id="failDialog-app-title">
+                    <h5>Failed to submit a file! Try again.
+                    </h5>
+                    <span id="fail-reason"></span>
+                </div>
+                <div class="row justify-content-center">
+                    <input id="dialog-ok-2" type="button" data-dismiss="modal" name="ok" value="OK"
+                           class="btn btn-netzcore-dark element-center btn-submit-upload-app btn-netzcore-dark-color"
+                           style="min-width: 64px; margin: 0;"/>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="timeOutDialog">
+    <div class="modal-dialog modal-sm" role="dialog">
+        <div class="modal-content">
+            <div class="modal-body text-center">
+                <div class="row dialog-row justify-content-center">
+                    <span class="img-error"></span>
+                </div>
+                <div class="row dialog-row justify-content-center">
+                    <h5>Upload Failed</h5>
+                    <span>The file upload timed out after 2 minutes. This may be due to network connectivity issues. Please check your connection and try again.</span>
+                </div>
+                <div class="row justify-content-center">
+                    <input id="dialog-ok-3" type="button" data-dismiss="modal" name="ok" value="OK"
+                           class="btn btn-netzcore-dark element-center btn-submit-upload-app btn-netzcore-dark-color"
+                           style="min-width: 64px; margin: 0;"/>
+<script type="application/javascript" src="/common/cloudUploadjs/jquery-3.7.1.min.js"></script>
+<script type="application/javascript" src="/common/cloudUploadjs/popper.min.js"></script>
+<script type="application/javascript" src="/common/cloudUploadjs/bootstrap.min.js"></script>
+<script type="application/javascript" src="/common/cloudUploadjs/bluebird.min.js"></script>
+<script type="application/javascript" src="/common/cloudUploadjs/js.cookie.min.js"></script>
+<script type="application/javascript" src="/common/cloudUploadjs/function.js"></script>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    
+
+    $(document).ready(function () {
+        // Initial display of #location-selection-step and #second-step-uploading
+        // is set server-side in SSOUploadSection.jsp from the singlePrinterFastPath
+        // request attribute, so the correct step paints from the first frame and
+        // there is no flash. Continue button is a transient control with no
+        // server-side initial state, so reset it here.
+        $('#continue-button-row').hide();
+
+        var deviceParams = [];
+        var device0= {deviceID: "47880448",deviceIDDescription: "SGC_PLN1BlackWhite1",siteName: "Location: Pollak Library - 1st FL North",siteKey: "1472",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device0);
+var device1= {deviceID: "91326968",deviceIDDescription: "SGC_PLN2BlackWhite1",siteName: "Location: Pollak Library - 2nd FL North",siteKey: "2595",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device1);
+var device2= {deviceID: "89229944",deviceIDDescription: "SGC_PLN4BlackWhite1",siteName: "Location: Pollak Library - 4th FL North",siteKey: "2597",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device2);
+var device3= {deviceID: "71822843",deviceIDDescription: "SGC_PLN4BlackWhite2",siteName: "Location: Pollak Library - 4th FL North",siteKey: "2597",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device3);
+var device4= {deviceID: "86455124",deviceIDDescription: "SGC_PLN2BlackWhite2",siteName: "Location: Pollak Library - 2nd FL North",siteKey: "2595",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device4);
+var device5= {deviceID: "38687900",deviceIDDescription: "SGC_PLN1BlackWhite2",siteName: "Location: Pollak Library - 1st FL North",siteKey: "1472",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device5);
+var device6= {deviceID: "92693703",deviceIDDescription: "SGC_PLN1BlackWhite3",siteName: "Location: Pollak Library - 1st FL North",siteKey: "1472",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device6);
+var device7= {deviceID: "62139083",deviceIDDescription: "SGC_PLN2BlackWhite3",siteName: "Location: Pollak Library - 2nd FL North",siteKey: "2595",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device7);
+var device8= {deviceID: "69445745",deviceIDDescription: "SGC_PLN4BlackWhite3",siteName: "Location: Pollak Library - 4th FL North",siteKey: "2597",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device8);
+var device9= {deviceID: "72015052",deviceIDDescription: "SGC_PLN2BlackWhite4",siteName: "Location: Pollak Library - 2nd FL North",siteKey: "2595",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device9);
+var device10= {deviceID: "94183666",deviceIDDescription: "SGC_PLN3BlackWhite1",siteName: "Location: Pollak Library - 3rd FL North",siteKey: "2596",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device10);
+var device11= {deviceID: "42939803",deviceIDDescription: "SGC_PLN1Color1",siteName: "Location: Pollak Library - 1st FL North",siteKey: "1472",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device11);
+var device12= {deviceID: "11391986",deviceIDDescription: "SGC_PLN2Color1",siteName: "Location: Pollak Library - 2nd FL North",siteKey: "2595",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device12);
+var device13= {deviceID: "18530015",deviceIDDescription: "SGMH_2404_BlackWhite",siteName: "Location: Mihaylo Hall (SGMH)",siteKey: "1474",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device13);
+var device14= {deviceID: "76168147",deviceIDDescription: "SGC_PLN4Color1",siteName: "Location: Pollak Library - 4th FL North",siteKey: "2597",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device14);
+var device15= {deviceID: "14777515",deviceIDDescription: "SGC_PLS1BlackWhite1",siteName: "Location: Pollak Library - 1st FL South",siteKey: "2598",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device15);
+var device16= {deviceID: "65442611",deviceIDDescription: "SGC_PLS4BlackWhite1",siteName: "Location: Pollak Library - 4th FL South",siteKey: "2599",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device16);
+var device17= {deviceID: "41764806",deviceIDDescription: "SGC_PLS4BLACKWHITE2",siteName: "Location: Pollak Library - 4th FL South",siteKey: "2599",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device17);
+var device18= {deviceID: "30666864",deviceIDDescription: "SGC_PLS5BlackWhite1",siteName: "Location: Pollak Library - 5th FL South",siteKey: "2600",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device18);
+var device19= {deviceID: "69280444",deviceIDDescription: "SGC_PLS5BLACKWHITE2",siteName: "Location: Pollak Library - 5th FL South",siteKey: "2600",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device19);
+var device20= {deviceID: "48817254",deviceIDDescription: "Black and White",siteName: "Location: CSUF Cloud",siteKey: "7130",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the GoPrint. Print virtually any document or web page from your internet connected device.&nbsp;</p><ol><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Submit Print job</li><li>Create a ReleaseID and ReleaseCode to identify your print job</li><li>Press OK</li><li>Walk over to the Printer located in your campus</li><li>Select your job and follow prompts to pay for and release your job</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device20);
+var device21= {deviceID: "20916173",deviceIDDescription: "Color",siteName: "Location: CSUF Cloud",siteKey: "7130",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the GoPrint. Print virtually any document or web page from your internet connected device.&nbsp;</p><ol><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Submit Print job</li><li>Create a ReleaseID and ReleaseCode to identify your print job</li><li>Press OK</li><li>Walk over to the Printer located in your campus</li><li>Select your job and follow prompts to pay for and release your job</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device21);
+var device22= {deviceID: "47232053",deviceIDDescription: "ATH_LH217BlackWhite",siteName: "Location: Athletics",siteKey: "1470",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device22);
+var device23= {deviceID: "58976329",deviceIDDescription: " CenterforScholars",siteName: "Location: Center for Scholars",siteKey: "1471",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device23);
+var device24= {deviceID: "92344187",deviceIDDescription: "Honors_PLS160",siteName: "Location: Honors",siteKey: "1473",customer: "CSU Fullerton",printingDesc: "Cloud Printing",instruction: "<p>Welcome to the CSUF Wireless Printing</p><ol><li>Select your branch</li><li>Select your printer</li><li>Press the Upload a Document button on the left side of this page</li><li>Upload a document or enter a URL</li><li>Select your Print job</li><li>Press Pay and Print</li><li>Walk over to the Printer location</li></ol>",message: "<p>Thank you for using GoPrint.</p>",printerSelectPrompt: "",siteSelectPrompt: ""};
+deviceParams.push(device24);
+
+
+        // Populate site and printer dropdowns from server-side deviceParams.
+        // For the single-printer case the populated dropdown is hidden inside
+        // the already-hidden selection step, but its change event still fires
+        // and SSOUploadSection.jsp's handler syncs #deviceID and #deviceIDParam
+        // for the upload form. Multi-printer cases render the menu normally.
+        // Scan&Print uses a separate flow (InitialAction -> LoginAction) and
+        // never renders this JSP, so QR-scan behavior is unaffected.
+        if (typeof populateLocationFromDeviceParams === 'function') {
+            populateLocationFromDeviceParams(deviceParams);
+        }
+    });
+</script>
+
+
+</body>
+<script type="application/javascript">
+    function turnOnPasswordStyle() {
+        $('#p-guest').attr('type', "password");
+    }
+</script>
+
+</html>
